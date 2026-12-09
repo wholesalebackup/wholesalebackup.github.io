@@ -2,12 +2,12 @@
 title: Releases
 permalink: /releases/
 canonical_url: https://wholesalebackup.com/releases/
-description: "Every WholesaleBackup release, newest first. Backup Ops Web Console, Windows and Mac backup clients, WSBU Server. Dated, with links to the setup guides."
+description: "Every WholesaleBackup release since December 2024, newest first. Backup Ops Web Console, Windows and Mac backup clients, WSBU Server. Dated, with links to the setup guides."
 ---
 
 # WholesaleBackup Releases
 
-Every release of the Backup Ops Web Console, the Windows and Mac backup clients, and the self-hosted WSBU Server, newest first. Updated 2026-12-08. Also on our website: [wholesalebackup.com/releases](https://wholesalebackup.com/releases/). Product pages: [Web Console](https://wholesalebackup.com/backup-software/web-console/), [pricing](https://wholesalebackup.com/pricing/). Knowledge base: [support.wholesalebackup.com](https://support.wholesalebackup.com/hc/en-us).
+Every release since December 2024 of the Backup Ops Web Console, the Windows and Mac backup clients, and the self-hosted WSBU Server, newest first. Updated 2026-12-08. Also on our website: [wholesalebackup.com/releases](https://wholesalebackup.com/releases/). Product pages: [Web Console](https://wholesalebackup.com/backup-software/web-console/), [pricing](https://wholesalebackup.com/pricing/). Knowledge base: [support.wholesalebackup.com](https://support.wholesalebackup.com/hc/en-us).
 
 
 ## December 2026
@@ -63,6 +63,45 @@ Every release of the Backup Ops Web Console, the Windows and Mac backup clients,
 
 - **2025-11-18** · Web Console `app-76b9-251118` · Clearer error messages on the build forms.
 
+## September 2025
+
+- **2025-09-09** · Web Console `app-87f3-250909` · More sub-user permissions: let sub-users use account recovery, edit computer statuses, and download installers for their assigned brands.
+
+## August 2025
+
+- **2025-08-28** · Web Console `app-732d-250828` · Fixes and improvements.
+- **2025-08-20** · Windows Client `25.08.20.d2187a38` · Fixes and improvements.
+- **2025-08-12** · Web Console `app-92ce-250812` · Bare metal restore from the console: pick a disk image, get a one-time code, boot the recovery environment and restore to a physical drive. [Guide](https://support.wholesalebackup.com/hc/en-us/articles/37943413633179-Bare-Metal-Restore)
+- **2025-08-11** · Windows Client `25.08.11.86f024bc` · Windows clients now report their disk image backups, ready for bare metal restore from the console. [Guide](https://support.wholesalebackup.com/hc/en-us/articles/37943413633179-Bare-Metal-Restore)
+
+## June 2025
+
+- **2025-06-02** · Windows Client `25.06.02.a11129df` · Fixes and improvements.
+
+## May 2025
+
+- **2025-05-20** · Windows Client `25.05.20.90aba743` · Fixes and improvements.
+- **2025-05-09** · Windows Client `25.05.09.a83aed08` · Fixes and improvements.
+
+## April 2025
+
+- **2025-04-28** · Windows Client `25.04.28.924d023d` · Restore a disk image directly to a physical drive; the drive is bootable when the restore finishes. [Guide](https://support.wholesalebackup.com/hc/en-us/articles/36445430133787-Restoring-Disk-Image-to-a-Physical-Drive)
+- **2025-04-23** · Web Console `app-c417-250423` · Fixes and improvements.
+- **2025-04-22** · Web Console `app-87cd-250422` · Fixes and improvements.
+
+## March 2025
+
+- **2025-03-27** · Web Console `app-dfd9-250327` · Security and stability improvements.
+
+## February 2025
+
+- **2025-02-27** · Web Console `app-4e2ee-250227` · Backblaze B2's Canadian region (ca-east) is now available when building a Backblaze brand, plus fixes and improvements.
+- **2025-02-10** · Windows Client `25.02.10.259210dc` · Restore a disk image to an Amazon S3 bucket of your choice, to virtualize existing hardware or start a new cloud instance from a backup. [Guide](https://support.wholesalebackup.com/hc/en-us/articles/33919173493787-Restore-Disk-Image-to-AWS-S3)
+
+## December 2024
+
+- **2024-12-31** · Web Console `app-385f-241231` · The self-hosted build form now links the server download and reminds partners to install the server before building a self-hosted brand.
+
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -71,7 +110,7 @@ Every release of the Backup Ops Web Console, the Windows and Mac backup clients,
    "@type": "ItemList",
    "@id": "https://wholesalebackup.github.io/releases/#list",
    "name": "WholesaleBackup releases",
-   "numberOfItems": 26,
+   "numberOfItems": 41,
    "itemListElement": [
     {
      "@type": "ListItem",
@@ -253,6 +292,111 @@ Every release of the Backup Ops Web Console, the Windows and Mac backup clients,
      "position": 26,
      "item": {
       "@id": "https://wholesalebackup.github.io/releases/#web-console-app-76b9-251118"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-87f3-250909"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-732d-250828"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.08.20.d2187a38"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-92ce-250812"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.08.11.86f024bc"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.06.02.a11129df"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.05.20.90aba743"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.05.09.a83aed08"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.04.28.924d023d"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-c417-250423"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-87cd-250422"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-dfd9-250327"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-4e2ee-250227"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.02.10.259210dc"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 41,
+     "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-385f-241231"
      }
     }
    ]
@@ -719,6 +863,277 @@ Every release of the Backup Ops Web Console, the Windows and Mac backup clients,
    "operatingSystem": "Web browser",
    "applicationCategory": "BusinessApplication",
    "releaseNotes": "Clearer error messages on the build forms.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#web-console-app-87f3-250909",
+   "name": "WholesaleBackup Web Console",
+   "softwareVersion": "app-87f3-250909",
+   "datePublished": "2025-09-09",
+   "operatingSystem": "Web browser",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "More sub-user permissions: let sub-users use account recovery, edit computer statuses, and download installers for their assigned brands.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#web-console-app-732d-250828",
+   "name": "WholesaleBackup Web Console",
+   "softwareVersion": "app-732d-250828",
+   "datePublished": "2025-08-28",
+   "operatingSystem": "Web browser",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Fixes and improvements.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.08.20.d2187a38",
+   "name": "WholesaleBackup Windows Client",
+   "softwareVersion": "25.08.20.d2187a38",
+   "datePublished": "2025-08-20",
+   "operatingSystem": "Windows",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Fixes and improvements.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#web-console-app-92ce-250812",
+   "name": "WholesaleBackup Web Console",
+   "softwareVersion": "app-92ce-250812",
+   "datePublished": "2025-08-12",
+   "operatingSystem": "Web browser",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Bare metal restore from the console: pick a disk image, get a one-time code, boot the recovery environment and restore to a physical drive.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   },
+   "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://support.wholesalebackup.com/hc/en-us/articles/37943413633179-Bare-Metal-Restore"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.08.11.86f024bc",
+   "name": "WholesaleBackup Windows Client",
+   "softwareVersion": "25.08.11.86f024bc",
+   "datePublished": "2025-08-11",
+   "operatingSystem": "Windows",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Windows clients now report their disk image backups, ready for bare metal restore from the console.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   },
+   "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://support.wholesalebackup.com/hc/en-us/articles/37943413633179-Bare-Metal-Restore"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.06.02.a11129df",
+   "name": "WholesaleBackup Windows Client",
+   "softwareVersion": "25.06.02.a11129df",
+   "datePublished": "2025-06-02",
+   "operatingSystem": "Windows",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Fixes and improvements.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.05.20.90aba743",
+   "name": "WholesaleBackup Windows Client",
+   "softwareVersion": "25.05.20.90aba743",
+   "datePublished": "2025-05-20",
+   "operatingSystem": "Windows",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Fixes and improvements.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.05.09.a83aed08",
+   "name": "WholesaleBackup Windows Client",
+   "softwareVersion": "25.05.09.a83aed08",
+   "datePublished": "2025-05-09",
+   "operatingSystem": "Windows",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Fixes and improvements.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.04.28.924d023d",
+   "name": "WholesaleBackup Windows Client",
+   "softwareVersion": "25.04.28.924d023d",
+   "datePublished": "2025-04-28",
+   "operatingSystem": "Windows",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Restore a disk image directly to a physical drive; the drive is bootable when the restore finishes.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   },
+   "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://support.wholesalebackup.com/hc/en-us/articles/36445430133787-Restoring-Disk-Image-to-a-Physical-Drive"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#web-console-app-c417-250423",
+   "name": "WholesaleBackup Web Console",
+   "softwareVersion": "app-c417-250423",
+   "datePublished": "2025-04-23",
+   "operatingSystem": "Web browser",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Fixes and improvements.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#web-console-app-87cd-250422",
+   "name": "WholesaleBackup Web Console",
+   "softwareVersion": "app-87cd-250422",
+   "datePublished": "2025-04-22",
+   "operatingSystem": "Web browser",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Fixes and improvements.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#web-console-app-dfd9-250327",
+   "name": "WholesaleBackup Web Console",
+   "softwareVersion": "app-dfd9-250327",
+   "datePublished": "2025-03-27",
+   "operatingSystem": "Web browser",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Security and stability improvements.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#web-console-app-4e2ee-250227",
+   "name": "WholesaleBackup Web Console",
+   "softwareVersion": "app-4e2ee-250227",
+   "datePublished": "2025-02-27",
+   "operatingSystem": "Web browser",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Backblaze B2's Canadian region (ca-east) is now available when building a Backblaze brand, plus fixes and improvements.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.02.10.259210dc",
+   "name": "WholesaleBackup Windows Client",
+   "softwareVersion": "25.02.10.259210dc",
+   "datePublished": "2025-02-10",
+   "operatingSystem": "Windows",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Restore a disk image to an Amazon S3 bucket of your choice, to virtualize existing hardware or start a new cloud instance from a backup.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   },
+   "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://support.wholesalebackup.com/hc/en-us/articles/33919173493787-Restore-Disk-Image-to-AWS-S3"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#web-console-app-385f-241231",
+   "name": "WholesaleBackup Web Console",
+   "softwareVersion": "app-385f-241231",
+   "datePublished": "2024-12-31",
+   "operatingSystem": "Web browser",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "The self-hosted build form now links the server download and reminds partners to install the server before building a self-hosted brand.",
    "url": "https://wholesalebackup.github.io/releases/",
    "publisher": {
     "@type": "Organization",

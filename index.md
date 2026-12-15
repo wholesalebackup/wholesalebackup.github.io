@@ -9,11 +9,11 @@ White-label backup software for MSPs, IT pros, and resellers. Brand the clients 
 
 ## Latest releases
 
+- **2026-12-14** Web Console: Security and stability improvements.
 - **2026-12-07** Web Console: Security and stability improvements.
 - **2026-12-01** Windows Client: Back up Microsoft 365 SharePoint: restore to a computer or back into SharePoint.
 - **2026-11-20** Windows Client: Back up Microsoft 365 OneDrive: restore files to a computer or back into OneDrive, as of a chosen date.
 - **2026-11-05** Mac Client: Fixes and improvements.
-- **2026-11-05** Windows Client: Back up Google Workspace: mail, Drive (including shared drives), calendar and contacts.
 
 [All releases](/releases/)
 

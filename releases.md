@@ -14,7 +14,7 @@ Every release since December 2024 of the Backup Ops Web Console, the Windows and
 
 - **2026-12-14** · Web Console `app-77bd-261214_134739` · Security and stability improvements. The console homepage now sums up Cloud-to-Cloud backup for Microsoft 365 (mail, OneDrive, SharePoint) and Google Workspace, with a link to the docs. [Guide](https://support.wholesalebackup.com/hc/en-us/articles/59991086802587-Cloud-to-Cloud-Backup-with-WholesaleBackup)
 - **2026-12-07** · Web Console `app-2026-12-07` · Security and stability improvements.
-- **2026-12-01** · Windows Client `26.12.01.891f468e` · Back up Microsoft 365 SharePoint: restore to a computer or back into SharePoint. Fixes and improvements.
+- **2026-12-01** · Windows Client `26.12.01.891f468e` · Back up Microsoft 365 SharePoint: restore to a computer or back into SharePoint. Fixes and improvements. [Guide](https://support.wholesalebackup.com/hc/en-us/articles/59951215156763-Backing-Up-Microsoft-365-SharePoint)
 
 ## November 2026
 
@@ -462,6 +462,10 @@ Every release since December 2024 of the Backup Ops Web Console, the Windows and
     "@id": "https://wholesalebackup.com/#organization",
     "name": "WholesaleBackup",
     "url": "https://wholesalebackup.com/"
+   },
+   "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://support.wholesalebackup.com/hc/en-us/articles/59951215156763-Backing-Up-Microsoft-365-SharePoint"
    }
   },
   {

@@ -7,11 +7,12 @@ description: "Every WholesaleBackup release since December 2024, newest first. B
 
 # WholesaleBackup Releases
 
-Every release since December 2024 of the Backup Ops Web Console, the Windows and Mac backup clients, and the self-hosted WSBU Server, newest first. Updated 2026-12-14. Also on our website: [wholesalebackup.com/releases](https://wholesalebackup.com/releases/). Product pages: [Web Console](https://wholesalebackup.com/backup-software/web-console/), [pricing](https://wholesalebackup.com/pricing/). Knowledge base: [support.wholesalebackup.com](https://support.wholesalebackup.com/hc/en-us).
+Every release since December 2024 of the Backup Ops Web Console, the Windows and Mac backup clients, and the self-hosted WSBU Server, newest first. Updated 2026-12-22. Also on our website: [wholesalebackup.com/releases](https://wholesalebackup.com/releases/). Product pages: [Web Console](https://wholesalebackup.com/backup-software/web-console/), [pricing](https://wholesalebackup.com/pricing/). Knowledge base: [support.wholesalebackup.com](https://support.wholesalebackup.com/hc/en-us).
 
 
 ## December 2026
 
+- **2026-12-21** · Web Console `app-541a-261221_135538` · Fixes and improvements.
 - **2026-12-14** · Web Console `app-77bd-261214_134739` · Security and stability improvements. The console homepage now sums up Cloud-to-Cloud backup for Microsoft 365 (mail, OneDrive, SharePoint) and Google Workspace, with a link to the docs. [Guide](https://support.wholesalebackup.com/hc/en-us/articles/59991086802587-Cloud-to-Cloud-Backup-with-WholesaleBackup)
 - **2026-12-07** · Web Console `app-2026-12-07` · Security and stability improvements.
 - **2026-12-01** · Windows Client `26.12.01.891f468e` · Back up Microsoft 365 SharePoint: restore to a computer or back into SharePoint. Fixes and improvements. [Guide](https://support.wholesalebackup.com/hc/en-us/articles/59951215156763-Backing-Up-Microsoft-365-SharePoint)
@@ -111,303 +112,327 @@ Every release since December 2024 of the Backup Ops Web Console, the Windows and
    "@type": "ItemList",
    "@id": "https://wholesalebackup.github.io/releases/#list",
    "name": "WholesaleBackup releases",
-   "numberOfItems": 42,
+   "numberOfItems": 43,
    "itemListElement": [
     {
      "@type": "ListItem",
      "position": 1,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-77bd-261214_134739"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-541a-261221_135538"
      }
     },
     {
      "@type": "ListItem",
      "position": 2,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-2026-12-07"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-77bd-261214_134739"
      }
     },
     {
      "@type": "ListItem",
      "position": 3,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.12.01.891f468e"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-2026-12-07"
      }
     },
     {
      "@type": "ListItem",
      "position": 4,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.11.20.e35957ab"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.12.01.891f468e"
      }
     },
     {
      "@type": "ListItem",
      "position": 5,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#mac-client-26.11.05.95980f52"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.11.20.e35957ab"
      }
     },
     {
      "@type": "ListItem",
      "position": 6,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.11.05.95980f52"
+      "@id": "https://wholesalebackup.github.io/releases/#mac-client-26.11.05.95980f52"
      }
     },
     {
      "@type": "ListItem",
      "position": 7,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-6233-261103_151304240216"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.11.05.95980f52"
      }
     },
     {
      "@type": "ListItem",
      "position": 8,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-1ac2b-261021"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-6233-261103_151304240216"
      }
     },
     {
      "@type": "ListItem",
      "position": 9,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#mac-client-26.10.20.70fbffc3"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-1ac2b-261021"
      }
     },
     {
      "@type": "ListItem",
      "position": 10,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#wsbu-server-26.10.20.74a64f64"
+      "@id": "https://wholesalebackup.github.io/releases/#mac-client-26.10.20.70fbffc3"
      }
     },
     {
      "@type": "ListItem",
      "position": 11,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.10.20.70fbffc3"
+      "@id": "https://wholesalebackup.github.io/releases/#wsbu-server-26.10.20.74a64f64"
      }
     },
     {
      "@type": "ListItem",
      "position": 12,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-16d2-261007"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.10.20.70fbffc3"
      }
     },
     {
      "@type": "ListItem",
      "position": 13,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-009c-261006"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-16d2-261007"
      }
     },
     {
      "@type": "ListItem",
      "position": 14,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.09.24.dee142ed"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-009c-261006"
      }
     },
     {
      "@type": "ListItem",
      "position": 15,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-c36a-260911"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.09.24.dee142ed"
      }
     },
     {
      "@type": "ListItem",
      "position": 16,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.09.01.3459807a"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-c36a-260911"
      }
     },
     {
      "@type": "ListItem",
      "position": 17,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.08.25.92470e8d"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.09.01.3459807a"
      }
     },
     {
      "@type": "ListItem",
      "position": 18,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-7c2e-260813"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.08.25.92470e8d"
      }
     },
     {
      "@type": "ListItem",
      "position": 19,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-8899-260715"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-7c2e-260813"
      }
     },
     {
      "@type": "ListItem",
      "position": 20,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#wsbu-server-26.07.08.66def00b"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-8899-260715"
      }
     },
     {
      "@type": "ListItem",
      "position": 21,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-285b2-260630"
+      "@id": "https://wholesalebackup.github.io/releases/#wsbu-server-26.07.08.66def00b"
      }
     },
     {
      "@type": "ListItem",
      "position": 22,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#mac-client-26.06.24.0ca3b44b"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-285b2-260630"
      }
     },
     {
      "@type": "ListItem",
      "position": 23,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.06.24.219ee212"
+      "@id": "https://wholesalebackup.github.io/releases/#mac-client-26.06.24.0ca3b44b"
      }
     },
     {
      "@type": "ListItem",
      "position": 24,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#mac-client-26.05.22.55f38c303"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.06.24.219ee212"
      }
     },
     {
      "@type": "ListItem",
      "position": 25,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-05a3-260520"
+      "@id": "https://wholesalebackup.github.io/releases/#mac-client-26.05.22.55f38c303"
      }
     },
     {
      "@type": "ListItem",
      "position": 26,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.05.20.6270b680"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-05a3-260520"
      }
     },
     {
      "@type": "ListItem",
      "position": 27,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-76b9-251118"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-26.05.20.6270b680"
      }
     },
     {
      "@type": "ListItem",
      "position": 28,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-87f3-250909"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-76b9-251118"
      }
     },
     {
      "@type": "ListItem",
      "position": 29,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-732d-250828"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-87f3-250909"
      }
     },
     {
      "@type": "ListItem",
      "position": 30,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.08.20.d2187a38"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-732d-250828"
      }
     },
     {
      "@type": "ListItem",
      "position": 31,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-92ce-250812"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.08.20.d2187a38"
      }
     },
     {
      "@type": "ListItem",
      "position": 32,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.08.11.86f024bc"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-92ce-250812"
      }
     },
     {
      "@type": "ListItem",
      "position": 33,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.06.02.a11129df"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.08.11.86f024bc"
      }
     },
     {
      "@type": "ListItem",
      "position": 34,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.05.20.90aba743"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.06.02.a11129df"
      }
     },
     {
      "@type": "ListItem",
      "position": 35,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.05.09.a83aed08"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.05.20.90aba743"
      }
     },
     {
      "@type": "ListItem",
      "position": 36,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.04.28.924d023d"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.05.09.a83aed08"
      }
     },
     {
      "@type": "ListItem",
      "position": 37,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-c417-250423"
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.04.28.924d023d"
      }
     },
     {
      "@type": "ListItem",
      "position": 38,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-87cd-250422"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-c417-250423"
      }
     },
     {
      "@type": "ListItem",
      "position": 39,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-dfd9-250327"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-87cd-250422"
      }
     },
     {
      "@type": "ListItem",
      "position": 40,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-4e2ee-250227"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-dfd9-250327"
      }
     },
     {
      "@type": "ListItem",
      "position": 41,
      "item": {
-      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.02.10.259210dc"
+      "@id": "https://wholesalebackup.github.io/releases/#web-console-app-4e2ee-250227"
      }
     },
     {
      "@type": "ListItem",
      "position": 42,
      "item": {
+      "@id": "https://wholesalebackup.github.io/releases/#windows-client-25.02.10.259210dc"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "item": {
       "@id": "https://wholesalebackup.github.io/releases/#web-console-app-385f-241231"
      }
     }
    ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wholesalebackup.github.io/releases/#web-console-app-541a-261221_135538",
+   "name": "WholesaleBackup Web Console",
+   "softwareVersion": "app-541a-261221_135538",
+   "datePublished": "2026-12-21",
+   "operatingSystem": "Web browser",
+   "applicationCategory": "BusinessApplication",
+   "releaseNotes": "Fixes and improvements.",
+   "url": "https://wholesalebackup.github.io/releases/",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://wholesalebackup.com/#organization",
+    "name": "WholesaleBackup",
+    "url": "https://wholesalebackup.com/"
+   }
   },
   {
    "@type": "SoftwareApplication",

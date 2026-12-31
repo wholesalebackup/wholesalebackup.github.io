@@ -9,11 +9,11 @@ White-label backup software for MSPs, IT pros, and resellers. Brand the clients 
 
 ## Latest releases
 
+- **2026-12-30** Mac Client: Back up Microsoft 365 Teams: channel messages with their pictures, and private chats as an option.
+- **2026-12-30** Windows Client: Back up Microsoft 365 Teams: channel messages with their pictures, and private chats as an option.
 - **2026-12-21** Web Console: Fixes and improvements.
 - **2026-12-14** Web Console: Security and stability improvements.
 - **2026-12-07** Web Console: Security and stability improvements.
-- **2026-12-01** Windows Client: Back up Microsoft 365 SharePoint: restore to a computer or back into SharePoint.
-- **2026-11-20** Windows Client: Back up Microsoft 365 OneDrive: restore files to a computer or back into OneDrive, as of a chosen date.
 
 [All releases](/releases/)
 
